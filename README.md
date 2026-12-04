@@ -5,7 +5,7 @@
 ### ☠️ Some Websites Are Built.
 ### ⚡ Others Are Summoned.
 
-<a href="[https://fastcat.brainbuddys.com](https://fastcat.mybabb.com/">
+<a href=" https://fastcat.mybabb.com/">
   <img
     src="./111_OgProtocol_FastCat_Face1200x630.webp"
     width="760"
