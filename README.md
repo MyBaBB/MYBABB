@@ -11,7 +11,7 @@
   <span class="spanner" style="font-family: 'Georgia', serif; color: whitesmoke;">Click "Zale" the Octopus!</span>
   <br>
   <a href="https://fastcat.mybabb.com">                   
-    <img src='./OctoWithStand2.png' width='175px'>
+    <img src='./111_OgProtocol_FastCat_Face1200x630.webp' width='175px'>
   </a>
 </div>
 
