@@ -1,30 +1,51 @@
 <div align="center">
-  <p><strong>Link to Fast Cat</strong></p>
-  <a href="https://fastcat.mybabb.com">
-    <img src="./111_OgProtocol_FastCat_Face1200x630.webp" width="560" alt="Fast Cat preview" />
-  </a>
-</div>
 
-<div align="center">
+### Fast Cat
+
+<a href="https://fastcat.mybabb.com" target="_blank">
   <img
-    src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=34&pause=1600¢er=true&vCenter=true&width=520&height=70&duration=4800&lines=Front-End+Web+Developer;React,+Tailwind+%26+JavaScript;Greetings!+%F0%9F%91%8B;I'm+Brett+Baker!"
-    alt="Front-End Web Developer - React, Tailwind & JavaScript - Greetings! I'm Brett Baker!"
+    src="./111_OgProtocol_FastCat_Face1200x630.webp"
+    width="560"
+    alt="Fast Cat Preview"
   />
-</div>
+</a>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,javascript,react,vite,firebase" alt="Frontend Tech Stack" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,ai,ps,xd,figma" alt="Tools and Design Stack" />
+<br /><br />
+
+<img
+  src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=34&pause=1600&center=true&vCenter=true&width=520&height=70&duration=4800&lines=Front-End+Web+Developer;React,+Tailwind+%26+JavaScript;Greetings!+%F0%9F%91%8B;I'm+Brett+Baker"
+  alt="Typing SVG"
+/>
+
+<br /><br />
+
+<img
+  src="https://skillicons.dev/icons?i=html,css,tailwind,javascript,react,vite,firebase"
+  alt="Frontend Tech Stack"
+/>
+
+<br />
+
+<img
+  src="https://skillicons.dev/icons?i=vscode,git,github,ps,figma"
+  alt="Tools"
+/>
+
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=mybabb.testreadmeconstruction" alt="Visitor Badge" />
-  <br />
-  <img
-    src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=28&pause=900¢er=true&vCenter=true&width=440&height=55&duration=2600&lines=Thanks+for+visiting+%F0%9F%91%8B;Let's+write+some+code!"
-    alt="Thanks for visiting! Let's write some code!"
-  />
+
+<img
+  src="https://visitor-badge.laobi.icu/badge?page_id=mybabb.mybabb"
+/>
+
+<br /><br />
+
+<img
+  src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=28&pause=900&center=true&vCenter=true&width=440&height=55&duration=2600&lines=Thanks+for+visiting+%F0%9F%91%8B;Let's+build+something+awesome"
+  alt="Thanks for visiting"
+/>
+
 </div>
