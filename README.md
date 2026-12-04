@@ -8,10 +8,10 @@
  
   
  <div align="center">
-  <span class="spanner" style="font-family: 'Georgia', serif; color: whitesmoke;">Click "Zale" the Octopus!</span>
+  <span class="spanner" style="font-family: 'Georgia', serif; color: whitesmoke;">Link to Fast Cat</span>
   <br>
   <a href="https://fastcat.mybabb.com">                   
-    <img src='./111_OgProtocol_FastCat_Face1200x630.webp' width='175px'>
+    <img src='./111_OgProtocol_FastCat_Face1200x630.webp' width='630px'>
   </a>
 </div>
 
