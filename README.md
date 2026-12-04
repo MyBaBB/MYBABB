@@ -1,5 +1,5 @@
 <div align="center">
-  <p><strong>Link to Fast Cat</strong></p>
+  <p align="center"><strong>Link to Fast Cat</strong></p>
   <a href="https://fastcat.mybabb.com">
     <img src="./111_OgProtocol_FastCat_Face1200x630.webp" width="560" alt="Fast Cat preview" />
   </a>
