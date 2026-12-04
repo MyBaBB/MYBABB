@@ -5,7 +5,7 @@
 ### ☠️ Some Websites Are Built.
 ### ⚡ Others Are Summoned.
 
-<a href="https://fastcat.brainbuddys.com">
+<a href="[https://fastcat.brainbuddys.com](https://fastcat.mybabb.com/">
   <img
     src="./111_OgProtocol_FastCat_Face1200x630.webp"
     width="760"
@@ -61,7 +61,7 @@ I create custom websites, landing pages, user interfaces, branding systems, and 
 
 Creative webcraft focused on custom builds, personality, speed, and results.
 
-🔗 **Portal:** https://fastcat.brainbuddys.com
+🔗 **Portal:** https://fastcat.mybabb.com/
 
 ---
 
