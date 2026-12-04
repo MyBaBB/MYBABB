@@ -1,7 +1,7 @@
 <div align="center">
 
 # ░░ Brett Baker ░░
-## Fast Cat Performance
+
 ### ☠️ Some Websites Are Built.
 ### ⚡ Others Are Summoned.
 
@@ -12,8 +12,8 @@
     alt="Fast Cat Webcraft"
   />
 </a>
-
-<br /><br />
+## Fast Cat Performance
+ 
 
 <img
   src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=32&pause=1800&center=true&vCenter=true&width=720&height=70&duration=4200&lines=Custom+Craftsmanship;A.I.+Enhanced;React+%2B+Tailwind+Developer;Digital+Problem+Solver;Building+Things+Worth+Remembering"
