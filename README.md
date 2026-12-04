@@ -20,7 +20,7 @@
   alt="Typing SVG"
 />
 
-<br /><br />
+<br />
 
 <img
   src="https://skillicons.dev/icons?i=html,css,tailwind,javascript,react,vite,firebase"
